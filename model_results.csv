@@ -1,0 +1,6 @@
+Model,MAE (pp),RMSE (pp)
+Gradient Boosting (HGB),1.93,2.7
+Linear Regression,2.01,2.84
+Random Forest,2.02,2.87
+Seasonal naive (lag 7d),4.55,6.98
+Persistence (1 hour earlier),6.96,9.69

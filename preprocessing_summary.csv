@@ -1,0 +1,11 @@
+Metric,Before (raw),After (clean)
+Rows,35717,35200
+Columns,4,23
+Car parks,30,28
+Exact duplicate rows,216,0
+Duplicate car-park/slot readings,268,0
+Negative occupancy rows,12,0
+Rows with rate > 1,373,0
+LastUpdated dtype,str,datetime64[us]
+Days covered,73,73
+Features for modeling,0,11
