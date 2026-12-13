@@ -26,7 +26,7 @@ Birmingham City Council's Parking Operations Manager needs to stop drivers from 
 | KQ4 | Prescriptive | Which car parks and time slots should receive a "nearly full – redirect" action, and how many congested slots and vehicles can be redirected if drivers follow the signs? |
 
 ## Dashboard
-- **Live link (GitHub Pages):** `https://<username>.github.io/uas-2802494723-birmingham-parking/dashboard/dashboard.html`
+- **Live link (GitHub Pages):** `https://farrelardan456-pixel.github.io/uas-2802494723-birmingham-parking/dashboard/dashboard.html`
 - **File in repository:** [`dashboard/dashboard.html`](dashboard/dashboard.html)
 - Screenshots: `dashboard/screenshots/`
 
@@ -47,7 +47,7 @@ Birmingham City Council's Parking Operations Manager needs to stop drivers from 
 
 **Option B – Local:**
 ```bash
-git clone https://github.com/<username>/uas-2802494723-birmingham-parking.git
+git clone https://github.com/farrelardan456-pixel/uas-2802494723-birmingham-parking.git
 cd uas-2802494723-birmingham-parking
 pip install -r requirements.txt
 cd notebook
