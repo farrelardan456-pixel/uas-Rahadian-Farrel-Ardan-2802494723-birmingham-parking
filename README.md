@@ -4,7 +4,7 @@
 |---|---|
 | **Name** | Rahadian Farrel Ardan |
 | **NIM** | 2802494723 |
-| **Class** | `<KELAS>` |
+| **Class** | `ISI_KODE_KELAS` |
 | **Course** | Enterprise Analytics (ISYS6933003) – UAS Take-Home Project |
 
 ## Summary
@@ -56,4 +56,4 @@ jupyter notebook 2802494723_analysis.ipynb   # then Kernel → Restart & Run All
 All paths are relative (`../data/raw/dataset.csv`) and the random seed is fixed (`RANDOM_STATE = 42`).
 
 ## Use of AI tools
-I used an AI assistant (Kiro / Claude) to help write and debug the Python code, suggest suitable models and charts, build the HTML dashboard template, and edit the English of the text. Example prompts: "Help me build a time-based train/test split and compare a seasonal-naive baseline with gradient boosting for car-park occupancy"; "How can I simulate redirecting drivers from full car parks to car parks with spare space?". I checked every result against the notebook output, re-ran the notebook from top to bottom, and `<describe what you changed yourself, e.g. adjusted thresholds, rewrote the business case, changed chart titles>`. All numbers in this repository are produced by the notebook from the real UCI data.
+I used an AI assistant (Kiro / Claude) to help write and debug the Python code, suggest suitable models and charts, build the HTML dashboard template, and edit the English of the text. Example prompts: "Help me build a time-based train/test split and compare a seasonal-naive baseline with gradient boosting for car-park occupancy"; "How can I simulate redirecting drivers from full car parks to car parks with spare space?". I checked every result against the notebook output, re-ran the notebook from top to bottom, and chose the dataset and the business case myself, asked for a redesign of the dashboard and changes to the forecast setup, compared the reported numbers with the notebook output, and uploaded and organised the repository myself. I also used GitHub Copilot only to move the uploaded files into the required folder structure. All numbers in this repository are produced by the notebook from the real UCI data.
